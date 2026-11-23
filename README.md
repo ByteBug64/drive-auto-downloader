@@ -176,8 +176,5 @@ To keep the extension ID the same on every machine, add a `"key"` field to `mani
 
 ## Support
 
-Found a bug or have a question? Please open an issue on this repository's **Issues** page, or email *[your email]*.
+Found a bug or have a question? Please open an issue on this repository's **Issues** page, or email *[zulusulaiman64@gmail.com]*.
 
-## License
-
-*[Choose a license, for example MIT, and add a LICENSE file.]*
