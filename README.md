@@ -1,7 +1,5 @@
 # Drive Auto Downloader
 
-![Drive Auto Downloader](icons/icon128.png)
-
 A Chrome extension that watches **one Google Drive folder** and automatically downloads any new files to your computer, keeping the **same folder structure and file names** as in Drive.
 
 Pick a folder once, switch it on, and you're done. New files, including those in subfolders, are downloaded within about 20 seconds.
