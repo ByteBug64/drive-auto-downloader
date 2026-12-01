@@ -1,0 +1,19 @@
+﻿# Private signing key for the extension ID. NEVER commit this.
+*.pem
+key.pem
+*.key
+# Secrets and local config
+.env
+.env.*
+client_secret*.json
+credentials*.json
+# Built packages and archives
+*.zip
+*.crx
+# Tooling and editor junk
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
