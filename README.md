@@ -1,8 +1,10 @@
 # Drive Auto Downloader
 
-A Chrome extension that watches **one Google Drive folder** and automatically downloads any new files to your computer, keeping the **same folder structure and file names** as in Drive.
+![Drive Auto Downloader](icons/icon128.png)
 
-Pick a folder once, switch it on, and you're done. New files, including those in subfolders, are downloaded within about 20 seconds.
+A Chrome extension that watches the **Google Drive folders and files you choose** and automatically downloads new files to your computer, keeping the **same folder structure and file names** as in Drive.
+
+Add your folders or files, decide what to download, switch it on, and you're done. New files, including those in subfolders, are downloaded automatically.
 
 > Drive Auto Downloader is an independent tool and is not affiliated with or endorsed by Google. Google Drive is a trademark of Google LLC.
 
@@ -11,9 +13,11 @@ Pick a folder once, switch it on, and you're done. New files, including those in
 ## Features
 
 - **Automatic downloads**: new files are detected and downloaded without any clicking.
+- **Many folders and files**: watch as many folders and single files as you like, all at once.
+- **You decide what downloads**: when you add a folder, you are asked whether to download everything. Choose No and tick only the files you want. Files added later are still downloaded automatically.
+- **You set the timing**: check every second, every few minutes, once a day or longer, or only when you press **Check now**.
 - **Same folder structure**: `Drive/Project/Photos/trip1.jpg` is saved as `Downloads/Project/Photos/trip1.jpg`.
 - **Subfolders included**: new subfolders are picked up automatically, at any depth.
-- **Checks every 20 seconds** until you switch it off.
 - **Any file type**: photos, videos, PDFs, Word files, ZIPs, audio and more.
 - **Google Docs, Sheets and Slides are exported** for you (PDF, DOCX, XLSX, CSV or PPTX, chosen in Settings).
 - **No duplicates**: files you already downloaded are skipped.
@@ -21,7 +25,7 @@ Pick a folder once, switch it on, and you're done. New files, including those in
 - **Notifications** for failed downloads and skipped files, each with its own on/off switch.
 - **Retry and cancel** controls, plus a history of recent activity.
 - **Uses the Google account you're already signed in with in Chrome.**
-- **Choose a folder your way**: paste a folder link, or type a name and pick it from the list ("My Drive" and "Shared with me" both work).
+- **Add things your way**: paste a folder or file link, or type a name and pick it from the list ("My Drive" and "Shared with me" both work).
 
 ---
 
@@ -45,11 +49,12 @@ Pick a folder once, switch it on, and you're done. New files, including those in
 
 1. Make sure Chrome is signed in to your Google account.
 2. Click the extension icon and press **Connect**. Approve the read-only Google Drive permission.
-3. In the **Choose a folder…** box, paste a Drive folder link or type a folder name, then pick it from the list.
-4. Switch the toggle **On**. Files already in the folder are downloaded first, then new ones as they arrive.
-5. Find your files in `Downloads/<folder name>/...`.
+3. In the **Add a folder or file…** box, paste a Drive link or type a name, then pick it from the list.
+4. The extension asks: *Download everything in this folder?* Choose **Yes, download all**, or **No, let me choose** and tick only the files you want, then press **Continue**.
+5. Find your files in `Downloads/<folder name>/...` (single files go to `Downloads/Drive files/`).
+6. Open **Settings** (gear icon) to change how often it checks, the export formats and the notifications.
 
-Only files placed in the folder you chose (and its subfolders) are ever downloaded. Nothing else in your Drive is touched.
+Only the folders and files you chose (and the subfolders of those folders) are ever downloaded. Nothing else in your Drive is touched.
 
 ### Reading the popup
 
@@ -59,6 +64,8 @@ Only files placed in the folder you chose (and its subfolders) are ever download
 | **Downloaded / Failed / Next check** | Totals, plus a countdown to the next check. |
 | **All / Failed / Skipped** | Filters for the activity list. |
 | **Retry** | Tries a failed download again. |
+| **Check now** | Looks for new files right away. |
+| **List icon on a folder** | Opens the file picker again so you can download more files from it. |
 | **Hover the green check** | Shows a button to download that file again (useful if you deleted the local copy). |
 | **Bell switch** | Turns all notifications on or off. |
 | **Gear icon** | Opens Settings (export formats and notification options). |
@@ -174,5 +181,8 @@ To keep the extension ID the same on every machine, add a `"key"` field to `mani
 
 ## Support
 
-Found a bug or have a question? Please open an issue on this repository's **Issues** page, or email *[zulusulaiman64@gmail.com]*.
+Found a bug or have a question? Please open an issue on this repository's **Issues** page, or email *[your email]*.
 
+## License
+
+*[Choose a license, for example MIT, and add a LICENSE file.]*
