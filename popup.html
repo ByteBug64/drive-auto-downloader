@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Drive auto downloader</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<main class="card">
+  <header class="hdr">
+    <div class="brand">
+      <svg viewBox="0 0 87.3 78" aria-hidden="true"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z" fill="#0066da"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0-1.2 4.5h27.5z" fill="#00ac47"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z" fill="#ea4335"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z" fill="#00832d"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z" fill="#2684fc"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z" fill="#ffba00"/></svg>
+      <h1>Drive auto downloader</h1>
+    </div>
+    <div class="onoff"><span id="onlabel">On</span><button id="power" class="switch" role="switch" aria-label="Monitoring on or off"><i></i></button></div>
+  </header>
+
+  <section class="acct">
+    <div class="who"><span class="avatar" id="avatar">?</span><span id="email" class="email">Not connected</span></div>
+    <button id="switch" class="link">Switch</button>
+  </section>
+  <div id="note" class="note" hidden></div>
+
+  <section class="watch">
+    <label class="lbl" for="finput">Watched folders and files</label>
+    <div class="field" id="field">
+      <span class="ic" data-i="link"></span>
+      <input id="finput" type="text" placeholder="Add a folder or file…" autocomplete="off" spellcheck="false">
+      <span class="ic" data-i="search"></span>
+      <ul id="drop" class="drop" hidden></ul>
+    </div>
+    <div id="ferr" class="ferr" hidden></div>
+    <div id="watches" class="watches"></div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span>Downloaded</span><b id="sDone">0</b></div>
+    <div class="stat"><span>Failed</span><b id="sFail" class="red">0</b></div>
+    <div class="stat"><span>Next check</span><b id="sNext">—</b></div>
+  </section>
+
+  <nav class="pills" id="pills">
+    <button data-f="all" class="on">All</button><button data-f="failed">Failed</button><button data-f="skipped">Skipped</button>
+    <button id="checknow" class="checknow" title="Look for new files right now">Check now</button>
+  </nav>
+  <ul id="list" class="list"></ul>
+
+  <footer class="foot">
+    <div class="bell"><span class="ic" data-i="bell"></span><span>Notifications</span></div>
+    <div class="right"><button id="nswitch" class="switch" role="switch" aria-label="Notifications"><i></i></button><button id="gear" class="iconbtn" aria-label="Settings" data-i="gear"></button></div>
+  </footer>
+</main>
+<script src="popup.js" type="module"></script>
+</body>
+</html>

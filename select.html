@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Choose files | Drive Auto Downloader</title><link rel="stylesheet" href="select.css"></head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1 id="title">Choose what to download</h1>
+    <p id="sub" class="sub">Loading the list of files…</p>
+    <div class="tools" id="tools" hidden>
+      <input id="q" type="search" placeholder="Search by name" aria-label="Search by name">
+      <select id="type" aria-label="File type">
+        <option value="all">All types</option><option value="image">Images</option><option value="video">Videos</option>
+        <option value="doc">PDFs and documents</option><option value="other">Other</option>
+      </select>
+      <button id="selAll" class="btn">Select all shown</button>
+      <button id="clear" class="btn">Clear</button>
+    </div>
+    <div id="warn" class="warn" hidden></div>
+  </div>
+</header>
+<main class="wrap"><div id="list" aria-live="polite"></div></main>
+<footer class="bar">
+  <div class="wrap barin">
+    <div id="summary" class="summary">0 selected</div>
+    <div class="actions">
+      <button id="cancel" class="btn">Cancel</button>
+      <button id="go" class="btn primary" disabled>Continue</button>
+    </div>
+  </div>
+</footer>
+<script src="select.js" type="module"></script>
+</body>
+</html>

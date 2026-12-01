@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Drive Auto Downloader",
+  "version": "1.1.0",
+  "description": "Automatically downloads new files from the Google Drive folders and files you choose, keeping the same folder structure.",
+  "minimum_chrome_version": "120",
+  "permissions": ["identity", "downloads", "storage", "notifications", "alarms", "offscreen"],
+  "host_permissions": ["https://www.googleapis.com/*", "https://oauth2.googleapis.com/*"],
+  "oauth2": {
+    "client_id": "335317446830-s1cgt8l25mcsolid9jq2os0ea62qvkeg.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/drive.readonly"]
+  },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": {
+    "default_title": "Drive Auto Downloader",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" }
+  },
+  "options_page": "options.html",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

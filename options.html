@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Drive Auto Downloader settings</title><link rel="stylesheet" href="options.css"></head>
+<body><main>
+<h1>Settings</h1>
+<section>
+  <h2>How often to check for new files</h2>
+  <p class="hint">Choose any time from 0 seconds upward, with no upper limit. Longer times use less of Google’s request limit and less battery.</p>
+  <div class="row" id="irow">
+    <span>Check every</span>
+    <span class="inline"><input type="number" id="ivalue" min="0" step="any" inputmode="decimal" aria-label="Time between checks">
+    <select id="iunit" aria-label="Unit"><option value="seconds">seconds</option><option value="minutes">minutes</option><option value="hours">hours</option><option value="days">days</option></select></span>
+  </div>
+  <label class="row">Only when I press “Check now” in the popup <input type="checkbox" id="imanual" class="sw"></label>
+  <p id="ihint" class="hint" aria-live="polite"></p>
+</section>
+<section>
+  <h2>Export formats for Google files</h2>
+  <p class="hint">Docs, Sheets, Slides and Drawings can’t be downloaded as-is, so they’re exported. Google limits exports to about 10 MB. CSV exports only the first sheet.</p>
+  <label class="row">Google Docs <select id="doc"><option value="pdf">PDF</option><option value="docx">Word (.docx)</option></select></label>
+  <label class="row">Google Sheets <select id="sheet"><option value="xlsx">Excel (.xlsx)</option><option value="csv">CSV</option></select></label>
+  <label class="row">Google Slides <select id="slide"><option value="pptx">PowerPoint (.pptx)</option><option value="pdf">PDF</option></select></label>
+</section>
+<section>
+  <h2>Notifications</h2>
+  <label class="row">All notifications <input type="checkbox" id="master" class="sw"></label>
+  <div id="subs">
+    <label class="row">Failed downloads <input type="checkbox" id="failed" class="sw"></label>
+    <label class="row">Already downloaded or skipped <input type="checkbox" id="skipped" class="sw"></label>
+    <label class="row">Updated files <input type="checkbox" id="updated" class="sw"></label>
+    <label class="row">Download success <input type="checkbox" id="success" class="sw"></label>
+    <label class="row sub">Combine into one summary, like “5 new files downloaded” <input type="checkbox" id="summary" class="sw"></label>
+  </div>
+  <div class="row"><span>Not seeing notifications? Send a test.</span><button id="test" class="btn">Send test</button></div>
+  <p id="thint" class="hint" aria-live="polite"></p>
+</section>
+<p id="saved" class="hint" aria-live="polite"></p>
+</main><script src="options.js"></script></body></html>
